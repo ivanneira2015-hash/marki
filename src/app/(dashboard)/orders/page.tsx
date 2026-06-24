@@ -50,7 +50,7 @@ export default function OrdersPage() {
               </div>
               <div style={{ textAlign: "right" }}>
                 <p style={{ fontSize: 16, fontWeight: 800, color: "#0f172a" }}>
-                  {o.total.toLocaleString("es-AR", { style: "currency", currency: "ARS" }){"}"}
+                  {o.total.toLocaleString("es-AR", { style: "currency", currency: "ARS" })}
                 </p>
                 <p style={{ fontSize: 12, color: "#94a3b8" }}>
                   {new Date(o.createdAt).toLocaleDateString("es-AR")}
